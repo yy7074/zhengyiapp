@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">郑易排盘</string>
+    <string name="settings">设置</string>
+    <string name="user_info">姓名:用户212648  乾造</string>
+    <string name="lunar_date">阴历:2006年冬月十三 子时</string>
+    <string name="solar_date">阳历:2007/01/01 00:00</string>
+    <string name="year">年</string>
+    <string name="month">月</string>
+    <string name="day">日</string>
+    <string name="hour">时</string>
+    <string name="yuan_male">元男</string>
+    <string name="wood_dog_score">木狗 80分</string>
+    <string name="north">北方</string>
+    <string name="south">南方</string>
+    <string name="east">东方</string>
+    <string name="west">西方</string>
+    <string name="northeast">东北</string>
+    <string name="northwest">西北</string>
+    <string name="southeast">东南</string>
+    <string name="southwest">西南</string>
+    <string name="bazi">八字</string>
+    <string name="name">姓名</string>
+    <string name="marriage">合婚</string>
+    <string name="compass">罗盘</string>
+    <string name="record">记录</string>
+</resources>
